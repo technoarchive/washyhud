@@ -1,0 +1,91 @@
+"resource/ui/hudaccountpanel.res"
+{
+	"CHudAccountPanel"
+	{
+		"delta_item_x"			"69"
+		"delta_item_start_y"		"92"
+		"delta_item_end_y"		"92"
+		"PositiveColor"			"0 255 0 255"
+		"NegativeColor"			"255 0 0 255"
+		"delta_lifetime"		"1"
+		"delta_item_font"		"bebas18"
+		
+	}
+	
+	"AccountBG"
+	{
+		"ControlName"	"CTFImagePanel"
+		"fieldName"		"AccountBG"
+		"xpos"			"5"
+		"ypos"			"103"
+		"zpos"			"0"
+		"wide"			"0"
+		"tall"			"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/misc_ammo_area_blue"
+		"scaleImage"	"1"	
+		"teambg_2"		"../hud/misc_ammo_area_red"
+		"teambg_3"		"../hud/misc_ammo_area_blue"
+	}
+	
+	"MetalIcon"	
+	{
+		"ControlName"	"CIconPanel"
+		"fieldName"		"MetalIcon"
+		"xpos"			"45"
+		"ypos"			"90"
+		"zpos"			"1"
+		"wide"			"10"
+		"tall"			"10"
+		"visible"		"0"
+		"enabled"		"0"
+		"scaleImage"	"1"	
+		"icon"			"ico_metal"
+		"iconColor"		"255 255 255 255"
+	}
+	
+	"AccountValue"
+	{
+		"ControlName"	"CExLabel"
+		"fieldName"		"AccountValue"
+		"xpos"			"0"
+		"ypos"			"100"
+		"zpos"			"2"
+		"wide"			"160"
+		"tall"			"30"
+		"autoResize"	"1"
+		"pinCorner"		"2"
+		"visible"		"1"
+		"enabled"		"1"
+		"tabPosition"	"0"
+		"labelText"		"%metal%"
+		"textAlignment"	"center"
+		"dulltext"		"0"
+		"brighttext"	"0"
+		"font"			"bebas18"
+		"fgcolor" "50 200 50 255"
+	}
+	"AccountValueShadow"
+	{
+		"ControlName"	"CExLabel"
+		"fieldName"		"AccountValueShadow"
+		"xpos"			"1"
+		"ypos"			"101"
+		"zpos"			"2"
+		"wide"			"160"
+		"tall"			"30"
+		"autoResize"	"1"
+		"pinCorner"		"2"
+		"visible"		"1"
+		"enabled"		"1"
+		"tabPosition"	"0"
+		"labelText"		"%metal%"
+		"textAlignment"	"center"
+		"dulltext"		"0"
+		"brighttext"	"0"
+		"font"			"bebas18"
+		"fgcolor" "0 0 0 255"
+	}
+
+}
